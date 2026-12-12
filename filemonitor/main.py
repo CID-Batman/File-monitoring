@@ -67,11 +67,11 @@ def get_snapshot(file_path):
     
                 
 
-json_file = Path(r"\\Users\\lovre\\Desktop\\filemonitor")
+json_file = Path(r"INSERT A PATH")
 
 
 def check_offline_changes(file_path, state_file="state.json", log_file="Log.json"):
-    secret = 'BORUT_JE_KULL'
+    secret = 'INSERT A SECRET'
     try:
         with open(state_file, "r") as f:
             previous = json.load(f)
@@ -130,7 +130,7 @@ def check_offline_changes(file_path, state_file="state.json", log_file="Log.json
 
 
 def check_hash(file_path, new_result):
-    savedFile = Path(r"C:\\Users\\lovre\\Desktop\\filemonitor\\Hashes.txt")
+    savedFile = Path(r"PATH TO Hashes.txt")
     hashes ={}
     with open(savedFile, "r") as file:
         for line in file:
@@ -181,17 +181,3 @@ if file_path is not None:
                 check_hash(item, new_result)
             
         check_offline_changes(file_path)
-
-
-
-
-
-
-##with open(r"C:\\Users\\lovre\\Desktop\\filemonitor\\Hashes.txt", 'a') as file:
-  ##  file.write((str(file_path) + "|" + new_result) + "\n")
-
-
-    
-
-
-#\Users\lovre\Desktop\test.txt
