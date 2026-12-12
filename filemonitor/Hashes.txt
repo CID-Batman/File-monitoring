@@ -1,0 +1,10 @@
+\Users\lovre\Desktop\test.txt|90e23e156327f7491de40c937bb79d7b49df2a940ed384140542749687eaa1e2
+\Users\lovre\Desktop\test2.txt|0318631efd2852ed6679061fcb16c1c11f471e7c1c56915df49d1366a5a05213
+C:\Users\lovre\Desktop\TEST|e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+C:\Users\lovre\Desktop\TEST\menu.txt|304437ab323b53e0abf80cd739a6035d62568668b08a574d26873fa8915ad2d4
+C:\Users\lovre\Desktop\test.txt|90e23e156327f7491de40c937bb79d7b49df2a940ed384140542749687eaa1e2
+C:\Users\lovre\Desktop\test2.txt|0318631efd2852ed6679061fcb16c1c11f471e7c1c56915df49d1366a5a05213
+\Users\lovre\Desktop\TEST\menu.txt|304437ab323b53e0abf80cd739a6035d62568668b08a574d26873fa8915ad2d4
+\Users\lovre\Desktop\TEST\New Text Document.txt|e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+\Users\lovre\Desktop\TEST\New folder\menu.txt|304437ab323b53e0abf80cd739a6035d62568668b08a574d26873fa8915ad2d4
+\Users\lovre\Desktop\TEST\New folder (2)\New Text Document.txt|e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
